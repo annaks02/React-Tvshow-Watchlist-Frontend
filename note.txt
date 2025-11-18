@@ -1,0 +1,65 @@
+*MINI PROJECT PLANNING & IMPLEMENTATION STEPS*
+
+1️⃣ *Understand the Concept*
+
+Write a small note on what your project does in one line.
+
+Identify main pages (e.g., Home, Form, Preview, Download).
+
+Note what data needs to be stored or displayed.
+
+2️⃣ *Design the Structure*
+
+Sketch a basic wireframe (paper or Figma) — what will be shown on each page.
+
+Decide the component structure (Parent → Child components).
+
+Plan reusable components (like buttons, cards, or modals).
+
+3️⃣ *Set Up the Project*
+
+Create the React app using Vite.
+
+Install dependencies like react-router-dom, react-icons, @mui/material, etc.
+
+Set up folder structure: /components, /pages, /assets, /utils.
+
+4️⃣ *Handle Data (State Management)*
+
+Use useState for form fields.
+
+Use useEffect for side effects like fetching or loading data.
+
+Pass data between components using props and callback functions.
+
+5️⃣ *Add Core Functionality*
+
+Implement the main logic (e.g., form validation, data preview, download button).
+
+Test each small feature separately before combining everything.
+
+Use libraries like html2canvas + jspdf for PDF creation if required.
+
+6️⃣ *Styling & Responsiveness*
+
+Use Material UI for layout.
+
+Make sure the design adapts to mobile and tablet screens.
+
+7️⃣ *Extra Features*
+
+Add search, filters, localStorage save, or dark mode.
+
+8️⃣ *Final Testing*
+
+Check all inputs, buttons, and output sections.
+
+Fix layout breaking issues.
+
+Remove console logs and unused code.
+
+9️⃣ *Submission*
+
+Host on Netlify / Vercel.
+
+Upload GitHub repo with a proper README file (project summary + steps).

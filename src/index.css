@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+.playfair{
+    font-family: "Playfair Display", serif;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.bgimg{
+    background-image: url('https://cdn.pixabay.com/photo/2015/01/18/15/14/theatre-603076_1280.jpg');
+    width: 100%;
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+
