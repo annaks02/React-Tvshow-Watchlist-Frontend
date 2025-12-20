@@ -48,11 +48,12 @@ function Recommands() {
 
      
      
-    const filterShows = (shows) => {
+   const filterShows = (shows) => {
+  const query = searchTerm.trim().toLowerCase();
   return shows.filter(show =>
-    show.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-    show.genre.toLowerCase().includes(searchTerm.toLowerCase()) ||
-    show.language.toLowerCase().includes(searchTerm.toLowerCase())
+    (show.title?.toLowerCase() || '').includes(query) ||
+    (show.genre?.toLowerCase() || '').includes(query) ||
+    (show.language?.toLowerCase() || '').includes(query)
   );
 };
 

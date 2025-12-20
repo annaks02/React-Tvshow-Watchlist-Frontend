@@ -13,7 +13,7 @@ import {
   Dialog, DialogTitle, DialogContent, DialogActions,
   TextField, FormControlLabel, Checkbox
 } from "@mui/material";
-import { getAllUsers, loginUser, registerUser } from '../services/allAPIs';
+import { loginUser, registerUser } from '../services/allAPIs';
 import Swal from 'sweetalert2';
 
 
@@ -68,35 +68,15 @@ function Header({ user, setUser }) {
 
         }
       } else {
-        const allUsersRes = await getAllUsers();
-      const allUsers = allUsersRes.data;
-
-      const alreadyExists = allUsers.some(
-        u =>
-          u.username.toLowerCase() === username.toLowerCase() ||
-          u.email.toLowerCase() === email.toLowerCase()
-      );
-
-      if (alreadyExists) {
+        await registerUser({ username, email, password });
         Swal.fire({
-          icon: 'error',
-          title: 'User already registered',
-          text: 'Try logging in instead.',
+          icon: 'success',
+          title: 'Registration successful!',
+          text: 'You can now log in with your credentials.',
+          showConfirmButton: false,
+          timer: 2000
         });
-        return;
-      }
-
-      await registerUser({ username, email, password });
-      Swal.fire({
-        icon: 'success',
-        title: 'Registration successful!',
-        text: 'You can now log in with your credentials.',
-        showConfirmButton: false,
-        timer: 2000,
-      });
-      setIsLogin(true);
-
-        
+        setIsLogin(true);
 
       }
     } catch (err) {
